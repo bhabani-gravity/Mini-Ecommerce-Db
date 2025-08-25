@@ -1,0 +1,10 @@
+DELETE FROM orders
+WHERE id = 5;
+ 
+
+
+
+
+
+
+
